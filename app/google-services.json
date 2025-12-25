@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098593147310",
+    "project_id": "myapp-sgtm",
+    "storage_bucket": "myapp-sgtm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098593147310:android:f9d452092b3f38c7c9903f",
+        "android_client_info": {
+          "package_name": "com.example.sgtmmyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIkwoT3Jx6uRMr4KPF1t81KosDRtfjImQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
